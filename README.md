@@ -1,5 +1,3 @@
-# indian-sign-language-recognition
-Indian Sign language recognition system
 # Indian Sign Language Sentence Recognition System
 
 ## System Architecture
